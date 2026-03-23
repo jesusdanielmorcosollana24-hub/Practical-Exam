@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset ="UTF-8">
+<title> PIZZA by the SLICE </title>
+
+<link rel="style" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+<h1>PIZZA by the SLICE</h1>
+<p class= "subtitle">Build your perfect pizza!</p>
+
+<form>
+
+<section> 
+
+<h2>Personal Details</h2>
+
+	<label for="fullname">Full Name</label>
+	<input type="text" id="fullname" required minlength="5" 	maxlength="50">
+
+	<label for="email"> Email </label>
+	<input type="text" id="Email" required>
+
+	<label for="phone"> Phone Number </label>
+	<input type="tel" id="phone" pattern="[0-9]{7,11}" 	placeholder="Enter 7-11 digits"required>
+
+	<label for="age"> Age </label>
+	<input type="number" id="age" min="14" max="99-100" required
+
+</section>
+
+<section>
+	<h2>Pizza Size</h2>
+
+	<label><input type="radio" name="size">Small</label>
+	<label><input type="radio" name="size">Medium</label>
+	<label><input type="radio" name="size">Large</label>
+	<label><input type="radio" name="size">Extra Large</label>
+</section>
+
+<section>
+	<h2>Crust Type</h2>
+	
+	<select required>
+	<option disabled selected> Choose a Crust </option>
+	
+	<option value="thin">Thin</option>
+  	<option value="thick">Thick</option>
+  	<option value="stuffed">Stuffed</option>
+  	<option value="gluten free">Gluten Free</option>
+
+	</select>
+</section>
+
+<section>
+	<h2>Sauce</h2>
+
+	<optgroup label="Classic">
+	<option>Tomato</option>
+	<option>Garlic White</option>
+	</optgroup>
+
+</section>
+
+
+</form>
+
+</body>
+
+</html>
